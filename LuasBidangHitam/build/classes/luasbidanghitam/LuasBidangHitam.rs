@@ -1,0 +1,2 @@
+luasbidanghitam.PersegiPanjang
+luasbidanghitam.LuasBidangHitam

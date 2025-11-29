@@ -1,0 +1,2 @@
+mntkannlaifktorial.Faktorial
+mntkannlaifktorial.MntkanNlaiFktorial
